@@ -12,3 +12,6 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.opt_local.expandtab = true
   end,
 })
+
+-- Show markup as written (LazyVim defaults to 2, which hides ``` fences, * for bold/italics, etc.)
+vim.opt.conceallevel = 0
