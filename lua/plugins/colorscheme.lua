@@ -11,6 +11,9 @@ return {
       vim.api.nvim_create_autocmd("ColorScheme", {
         pattern = "vscode",
         callback = function()
+          if not require("vscode.config").opts.transparent then
+            return
+          end
           for _, group in ipairs({
             "NormalFloat",
             "FloatBorder",
